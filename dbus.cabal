@@ -90,7 +90,7 @@ library
     , exceptions < 0.11
     , filepath < 1.6
     , lens < 5.4
-    , network >= 3.2 && < 3.3
+    , network >= 3.2 && < 4.1
     , parsec < 3.2
     , random < 1.4
     , split < 0.3
@@ -135,7 +135,7 @@ test-suite dbus_tests
     , directory < 1.4
     , extra < 1.9
     , filepath < 1.6
-    , network >= 3.2 && < 3.3
+    , network >= 3.2 && < 4.1
     , parsec < 3.2
     , process < 1.7
     , QuickCheck < 2.19
